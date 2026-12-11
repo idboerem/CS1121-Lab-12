@@ -63,5 +63,8 @@ Explain how you accessed the element form twos and passed it to printNumbers
 Run the program for the TA.
 https://docs.google.com/forms/d/e/1FAIpQLSeNWGJziWFeumPe6D-ekuztQmzViXOqGjfAnHxOcNiWmPjhSA/viewform?usp=dialog
 
-Completing the Lab
+Completing the Lab:
 All files involved in the lab should be submitted in a zip file.
+
+Flash Cards:
+Create a few flashcards on the following topics: Arrays, loops, Constructors, and Printing Arrays
